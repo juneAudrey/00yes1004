@@ -1,7 +1,7 @@
 {
-  "name": "채운이의 대전쟁",
-  "short_name": "채운이의 대전쟁",
-  "description": "유튜버 vs 애니메이션 타워 대전쟁 게임",
+  "name": "딴",
+  "short_name": "딴",
+  "description": "유튜버 vs 애니메이션 타워 디펜스 게임",
   "start_url": "./index.html",
   "display": "fullscreen",
   "orientation": "landscape",
